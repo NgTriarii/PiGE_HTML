@@ -1,0 +1,24 @@
+    Create a MathBuzz gossip portal with mathematics related articles.
+    The website should contain the article content and leads of the few other articles.
+    Use appropriate HTML elements and CSS styles.
+
+    Please check the attached screenshots and use attached text and image
+    source materials.
+
+    List of requirements:
+    1. Website has a container for article content and article leads
+       with content provided in plain text files (2pt)
+    2. Website is called MathBuzz (0.5pt)
+    3. Headers of the articles and leads are centered within their containers (0.5pt)
+    4. Content of the articles and articles leads is justified (0.5pt)
+    5. Content of the articles and articles leads is in Lucida Sans font,
+       if this font is missing, Verdana is applied,
+       and if Verdana is also missing it is handled appropriately (0.5pt)
+    7. Appropriate HTML elements are used to hold containers, text contents, list and headers (1pt)
+    9. Image of the couple in the article lead is surrunded by the text
+       and is appropriately annotated (1pt)
+    9. Over the article content there is a centered box with the information:
+       "WOULD YOU LIKE TO READ THE REST? USE BROWSER DEBUGGING TOOLS" (2pt)
+    10. The box is red and has slighltly rounded corners (1pt)
+    11. Text color is white and the background is slightly transparent (20%) (1pt)
+    12. Article content is blurred and the blur gets more intense towards the bottom of the page (2pt)
